@@ -15,7 +15,6 @@ jobs:
         with:
           fetch-depth: 0
 
-
       - name: Run the Build Script
         run: ./scripts/build.sh
 
